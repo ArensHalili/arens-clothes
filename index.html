@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Arens Clothes — Premium Minimal Fashion</title>
+<meta name="description" content="Arens Clothes — minimal, elegant and premium essentials in black, white and grey." />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#home" class="logo">ARENS<span>.</span></a>
+    <nav class="menu" id="menu">
+      <a href="#home" data-i18n="nav_home">Home</a>
+      <a href="#shop" data-i18n="nav_shop">Shop</a>
+      <a href="#collections" data-i18n="nav_collections">Collections</a>
+      <a href="#about" data-i18n="nav_about">About</a>
+      <a href="#contact" data-i18n="nav_contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="icon-btn" id="langBtn" aria-label="Language">EN</button>
+      <button class="icon-btn" id="themeBtn" aria-label="Theme">☾</button>
+      <button class="icon-btn cart-btn" id="cartBtn" aria-label="Cart">🛍<span class="badge" id="cartCount">0</span></button>
+      <button class="icon-btn burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <img src="images/hero.jpg" alt="Arens Clothes campaign" class="hero-img" />
+  <div class="hero-overlay"></div>
+  <div class="container hero-content reveal">
+    <p class="eyebrow" data-i18n="hero_eyebrow">NEW SEASON 2026</p>
+    <h1 data-i18n="hero_title">Essentials, refined.</h1>
+    <p class="lead" data-i18n="hero_sub">Minimal silhouettes in black, white and grey. Made to last.</p>
+    <a href="#shop" class="btn" data-i18n="shop_now">Shop Now</a>
+  </div>
+</section>
+
+<section class="section" id="shop">
+  <div class="container">
+    <h2 class="title reveal" data-i18n="shop_title">Shop</h2>
+    <div class="grid" id="products"></div>
+  </div>
+</section>
+
+<section class="section alt" id="collections">
+  <div class="container">
+    <h2 class="title reveal" data-i18n="col_title">Collections</h2>
+    <div class="grid cols">
+      <article class="col-card reveal"><img src="images/p1.jpg" alt="Monochrome collection" loading="lazy" /><div class="col-info"><h3 data-i18n="col_1">Monochrome</h3><p data-i18n="col_1_d">Pure black essentials.</p></div></article>
+      <article class="col-card reveal"><img src="images/p2.jpg" alt="Winter collection" loading="lazy" /><div class="col-info"><h3 data-i18n="col_2">Winter</h3><p data-i18n="col_2_d">Heavyweight comfort.</p></div></article>
+      <article class="col-card reveal"><img src="images/p3.jpg" alt="Basics collection" loading="lazy" /><div class="col-info"><h3 data-i18n="col_3">Basics</h3><p data-i18n="col_3_d">Everyday staples.</p></div></article>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container about">
+    <div class="reveal">
+      <h2 class="title" data-i18n="about_title">About Us</h2>
+      <p data-i18n="about_p1">Arens Clothes was born from a simple idea: fewer pieces, better made. Every garment is designed in a restrained palette and cut for a clean, modern fit.</p>
+      <p data-i18n="about_p2">We work with durable fabrics and small production runs, so what you wear stays with you season after season.</p>
+    </div>
+    <img class="reveal" src="images/hero.jpg" alt="Arens studio" loading="lazy" />
+  </div>
+</section>
+
+<section class="section alt" id="contact">
+  <div class="container narrow">
+    <h2 class="title reveal" data-i18n="contact_title">Contact</h2>
+    <form class="form reveal" id="contactForm">
+      <input type="text" id="cname" required data-i18n-ph="ph_name" placeholder="Name" />
+      <input type="email" id="cmail" required data-i18n-ph="ph_email" placeholder="Email" />
+      <textarea id="cmsg" rows="5" required data-i18n-ph="ph_msg" placeholder="Message"></textarea>
+      <button class="btn" type="submit" data-i18n="send">Send</button>
+      <p class="note" id="formNote"></p>
+    </form>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div><a href="#home" class="logo">ARENS<span>.</span></a><p class="muted" data-i18n="footer_tag">Minimal essentials, made to last.</p></div>
+    <div class="socials">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="TikTok">TikTok</a>
+      <a href="#" aria-label="X">X</a>
+    </div>
+  </div>
+  <p class="copy">© 2026 Arens Clothes</p>
+</footer>
+
+<aside class="cart" id="cart" aria-hidden="true">
+  <div class="cart-head"><h3 data-i18n="cart_title">Your Cart</h3><button class="icon-btn" id="closeCart">✕</button></div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-foot">
+    <div class="row"><span data-i18n="total">Total</span><strong id="cartTotal">€0</strong></div>
+    <button class="btn full" id="checkout" data-i18n="checkout">Checkout</button>
+  </div>
+</aside>
+<div class="backdrop" id="backdrop"></div>
+<script src="script.js"></script>
+</body>
+</html>
